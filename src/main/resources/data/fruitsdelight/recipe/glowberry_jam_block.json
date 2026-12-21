@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam",
+    "fruitsdelight:glowberry_jam"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:glowberry_jam_block"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:glass_bottle"
+  },
+  "experience": 0.1,
+  "ingredients": [
+    "#c:foods/fruits/blueberry",
+    "#c:foods/fruits/blueberry",
+    "#c:drinks/milk",
+    "#c:eggs",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "drinks",
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:blueberry_custard"
+  }
+}

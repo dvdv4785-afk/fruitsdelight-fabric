@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam",
+    "fruitsdelight:hamimelon_jam"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:hamimelon_jam_block"
+  }
+}

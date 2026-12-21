@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello",
+    "fruitsdelight:pineapple_jello"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:pineapple_jello_block"
+  }
+}

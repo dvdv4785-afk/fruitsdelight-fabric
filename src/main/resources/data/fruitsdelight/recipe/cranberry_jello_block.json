@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello",
+    "fruitsdelight:cranberry_jello"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:cranberry_jello_block"
+  }
+}

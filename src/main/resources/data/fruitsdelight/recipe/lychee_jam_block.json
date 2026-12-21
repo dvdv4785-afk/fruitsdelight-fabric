@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam",
+    "fruitsdelight:lychee_jam"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:lychee_jam_block"
+  }
+}

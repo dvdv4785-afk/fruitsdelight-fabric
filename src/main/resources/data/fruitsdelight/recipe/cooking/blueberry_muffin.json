@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cooking",
+  "experience": 0.1,
+  "ingredients": [
+    "#c:foods/fruits/blueberry",
+    "#c:foods/fruits/blueberry",
+    "#c:foods/dough",
+    "#c:drinks/milk",
+    "#c:eggs",
+    "minecraft:sugar"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 2,
+    "id": "fruitsdelight:blueberry_muffin"
+  }
+}

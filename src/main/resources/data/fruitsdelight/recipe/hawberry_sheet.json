@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "#c:foods/fruits/hawberry",
+    "#c:foods/fruits/hawberry",
+    "#c:foods/fruits/hawberry",
+    "minecraft:sugar"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:hawberry_sheet"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam",
+    "fruitsdelight:pineapple_jam"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:pineapple_jam_block"
+  }
+}

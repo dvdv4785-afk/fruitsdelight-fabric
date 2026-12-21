@@ -1,0 +1,18 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 0.1,
+  "ingredients": [
+    "#c:foods/raw_chicken",
+    "#c:foods/fruits/fig",
+    "#c:foods/fruits/fig"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:fig_chicken_stew"
+  }
+}

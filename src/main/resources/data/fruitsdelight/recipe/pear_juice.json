@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "type": "l2core:potion",
+      "potion": "minecraft:water"
+    },
+    "minecraft:sugar",
+    "#c:foods/fruits/pear",
+    "#c:foods/fruits/pear"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:pear_juice"
+  }
+}

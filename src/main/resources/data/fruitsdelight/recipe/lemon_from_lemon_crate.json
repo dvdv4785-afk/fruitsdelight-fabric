@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:lemon_crate"
+  ],
+  "result": {
+    "count": 9,
+    "id": "fruitsdelight:lemon"
+  }
+}

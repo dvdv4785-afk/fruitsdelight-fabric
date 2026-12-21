@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:hamimelon_slice"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:hamimelon_seeds"
+  }
+}

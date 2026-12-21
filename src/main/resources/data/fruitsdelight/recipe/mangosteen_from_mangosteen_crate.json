@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:mangosteen_crate"
+  ],
+  "result": {
+    "count": 9,
+    "id": "fruitsdelight:mangosteen"
+  }
+}

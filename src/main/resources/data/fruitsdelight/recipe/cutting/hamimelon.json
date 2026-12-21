@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "fruitsdelight:hamimelon"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 9,
+        "id": "fruitsdelight:hamimelon_slice"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

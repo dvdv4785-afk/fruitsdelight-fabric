@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello",
+    "fruitsdelight:sweetberry_jello"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:sweetberry_jello_block"
+  }
+}

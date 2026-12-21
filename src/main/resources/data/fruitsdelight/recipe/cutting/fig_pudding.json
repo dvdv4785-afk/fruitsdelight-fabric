@@ -1,0 +1,15 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "fruitsdelight:fig_pudding"
+  ],
+  "result": [
+    {
+      "item": {
+        "count": 4,
+        "id": "fruitsdelight:fig_pudding_slice"
+      }
+    }
+  ],
+  "tool": "#c:tools/knife"
+}

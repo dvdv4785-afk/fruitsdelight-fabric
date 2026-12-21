@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": "minecraft:ice",
+    "M": "#c:foods/fruits/kiwi",
+    "S": "minecraft:stick"
+  },
+  "pattern": [
+    " MM",
+    "IMM",
+    "SI "
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:kiwi_popsicle"
+  }
+}

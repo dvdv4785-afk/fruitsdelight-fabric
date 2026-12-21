@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello",
+    "fruitsdelight:lemon_jello"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:lemon_jello_block"
+  }
+}

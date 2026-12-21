@@ -1,0 +1,21 @@
+{
+  "type": "farmersdelight:cooking",
+  "container": {
+    "count": 1,
+    "id": "minecraft:bowl"
+  },
+  "experience": 0.1,
+  "ingredients": [
+    "#c:foods/raw_pork",
+    "fruitsdelight:orange_slice",
+    "fruitsdelight:orange_slice",
+    "fruitsdelight:orange_slice",
+    "fruitsdelight:orange_slice",
+    "#c:foods/cabbage"
+  ],
+  "recipe_book_tab": "meals",
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:orange_marinated_pork"
+  }
+}

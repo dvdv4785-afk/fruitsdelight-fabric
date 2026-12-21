@@ -1,0 +1,13 @@
+{
+  "type": "fruitsdelight:jam_craft_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:bowl",
+    "#c:foods/fruits/mango",
+    "#fruitsdelight:jam"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:mango_salad"
+  }
+}

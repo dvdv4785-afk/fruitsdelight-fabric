@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "A": "minecraft:wheat",
+    "B": "#c:foods/fruits/lemon",
+    "C": "#c:drinks/milk"
+  },
+  "pattern": [
+    " C ",
+    "ABA"
+  ],
+  "result": {
+    "count": 8,
+    "id": "fruitsdelight:lemon_cookie"
+  }
+}

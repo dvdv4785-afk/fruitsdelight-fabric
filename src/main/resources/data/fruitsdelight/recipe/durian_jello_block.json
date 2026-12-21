@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello",
+    "fruitsdelight:durian_jello"
+  ],
+  "result": {
+    "count": 1,
+    "id": "fruitsdelight:durian_jello_block"
+  }
+}
