@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "fruitsdelight",
+  "version": "${version}",
+  "name": "Fruits Delight",
+  "description": "Fruit trees and bushes. Jelly and food. Fabric port of the Minecraft-LightLand mod.",
+  "authors": ["lcy0x1 (original)"],
+  "license": "LGPL-2.1",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.xkmc.fruitsdelight.init.FruitsDelight"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
