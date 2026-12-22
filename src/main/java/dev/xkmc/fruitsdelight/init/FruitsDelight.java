@@ -42,13 +42,14 @@ public class FruitsDelight implements ModInitializer {
 		net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STARTING.register(s -> {
 			if (!cauldronInit) { cauldronInit = true; dev.xkmc.fruitsdelight.init.food.FDCauldrons.init(); }
 		});
+		dev.xkmc.fruitsdelight.init.data.FDLoot.register();
 		PlantDataEntry.registerComposters();
 		PlantDataEntry.run(e -> BiomeModifications.addFeature(
 				BiomeSelectors.tag(e.getBiomeTag()), GenerationStep.Decoration.VEGETAL_DECORATION, e.getPlacementKey()));
 
 		var tabKey = ResourceKey.create(Registries.CREATIVE_MODE_TAB, FDReg.id("fruits_delight"));
 		Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, tabKey, FabricItemGroup.builder()
-				.title(Component.literal("Fruits Delight"))
+				.title(Component.translatable("itemGroup.fruitsdelight.fruits_delight"))
 				.icon(() -> new ItemStack(FDTrees.LYCHEE.getFruit()))
 				.displayItems((ctx, out) -> {
 					for (var item : FDReg.TAB_ITEMS) {
