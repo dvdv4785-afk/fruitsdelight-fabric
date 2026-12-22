@@ -8,7 +8,7 @@
     "LivingEntityMixin",
     "BoatMixin",
     "AnimalMixin",
-    "PlayerMixin",
+    "PlayerMixin","EntityMixin",
     "FoodDataMixin",
     "BlockStateBaseMixin",
     "BrushableBlockMixin"
