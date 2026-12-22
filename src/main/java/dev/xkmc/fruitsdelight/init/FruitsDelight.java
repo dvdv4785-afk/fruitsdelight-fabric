@@ -23,6 +23,8 @@ public class FruitsDelight implements ModInitializer {
 
 	public static final String MODID = "fruitsdelight";
 
+	private static boolean cauldronInit = false;
+
 	@Override
 	public void onInitialize() {
 		FDEffects.register();
@@ -34,7 +36,12 @@ public class FruitsDelight implements ModInitializer {
 		FDFood.register();
 		FDJuice.register();
 		FDBlocks.register();
+		dev.xkmc.fruitsdelight.content.recipe.FDRecipes.register();
 
+		dev.xkmc.fruitsdelight.init.food.FDCauldrons.register();
+		net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents.SERVER_STARTING.register(s -> {
+			if (!cauldronInit) { cauldronInit = true; dev.xkmc.fruitsdelight.init.food.FDCauldrons.init(); }
+		});
 		PlantDataEntry.registerComposters();
 		PlantDataEntry.run(e -> BiomeModifications.addFeature(
 				BiomeSelectors.tag(e.getBiomeTag()), GenerationStep.Decoration.VEGETAL_DECORATION, e.getPlacementKey()));

@@ -24,6 +24,8 @@ public class FDReg {
 	/** Items shown in the creative tab, in registration order. */
 	public static final List<Item> TAB_ITEMS = new ArrayList<>();
 
+	public static final String MODID_PREFIX = "fruitsdelight_";
+
 	public static Identifier id(String name) {
 		return Identifier.fromNamespaceAndPath(FruitsDelight.MODID, name);
 	}

@@ -3,8 +3,9 @@
   "category": "misc",
   "ingredients": [
     {
-      "type": "l2core:potion",
-      "potion": "minecraft:water"
+      "fabric:type": "fabric:components",
+      "base": "minecraft:potion",
+      "components": {"minecraft:potion_contents": {"potion": "minecraft:water"}}
     },
     "minecraft:sugar",
     "#c:foods/fruits/orange",
