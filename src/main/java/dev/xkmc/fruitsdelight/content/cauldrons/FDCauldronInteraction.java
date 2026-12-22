@@ -21,11 +21,11 @@ public record FDCauldronInteraction(SimpleInteraction action, ItemStack result,
 		implements CauldronInteraction {
 
 	public static FDCauldronInteraction of(SimpleInteraction action) {
-		return of(action, ItemStack.EMPTY, SoundEvents.GENERIC_SPLASH.value());
+		return of(action, ItemStack.EMPTY, SoundEvents.GENERIC_SPLASH);
 	}
 
 	public static FDCauldronInteraction withHeat(SimpleInteraction action) {
-		return new FDCauldronInteraction(action, ItemStack.EMPTY, SoundEvents.GENERIC_SPLASH.value(), stack -> true, true);
+		return new FDCauldronInteraction(action, ItemStack.EMPTY, SoundEvents.GENERIC_SPLASH, stack -> true, true);
 	}
 
 	public static FDCauldronInteraction of(SimpleInteraction action, ItemStack result, SoundEvent sound) {
@@ -36,7 +36,7 @@ public record FDCauldronInteraction(SimpleInteraction action, ItemStack result,
 	public InteractionResult interact(BlockState state, Level level, BlockPos pos, Player player, InteractionHand hand, ItemStack stack) {
 		if (perform(state, level, pos, stack)) {
 			if (!level.isClientSide()) {
-				ItemStack remain = stack.getCraftingRemainder();
+				ItemStack remain = stack.getItem().getCraftingRemainder();
 				if (!player.getAbilities().instabuild)
 					stack.shrink(1);
 				if (!result.isEmpty()) {

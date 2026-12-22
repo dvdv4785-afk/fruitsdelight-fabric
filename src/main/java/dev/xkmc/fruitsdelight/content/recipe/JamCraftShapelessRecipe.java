@@ -45,8 +45,9 @@ public class JamCraftShapelessRecipe extends ShapelessRecipe {
 	}
 
 	@Override
-	public RecipeSerializer<? extends ShapelessRecipe> getSerializer() {
-		return FDRecipes.SHAPELESS;
+	@SuppressWarnings({"unchecked", "rawtypes"})
+	public RecipeSerializer<ShapelessRecipe> getSerializer() {
+		return (RecipeSerializer) FDRecipes.SHAPELESS;
 	}
 
 	public static final MapCodec<JamCraftShapelessRecipe> CODEC = RecordCodecBuilder.mapCodec(i -> i.group(

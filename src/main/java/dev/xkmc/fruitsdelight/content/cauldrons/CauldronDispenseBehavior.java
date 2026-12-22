@@ -23,7 +23,7 @@ public class CauldronDispenseBehavior extends DefaultDispenseItemBehavior {
 		else if (state.is(Blocks.WATER_CAULDRON)) map = CauldronInteraction.WATER;
 		if (map != null && map.map().get(stack.getItem()) instanceof FDCauldronInteraction action) {
 			if (action.perform(state, level, pos, stack)) {
-				ItemStack remain = stack.getCraftingRemainder();
+				ItemStack remain = stack.getItem().getCraftingRemainder();
 				stack.shrink(1);
 				if (!action.result().isEmpty()) Block.popResource(level, pos, action.result().getItem().getDefaultInstance());
 				if (!remain.isEmpty()) Block.popResource(level, pos, remain);

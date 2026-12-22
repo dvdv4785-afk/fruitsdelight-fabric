@@ -43,11 +43,11 @@ public class FDCauldronBlock extends AbstractCauldronBlock {
 	@Override
 	protected void entityInside(BlockState state, Level level, BlockPos pos, Entity entity,
 								InsideBlockEffectApplier applier, boolean intersects) {
-		if (entity instanceof ItemEntity item && this.isEntityInsideContent(state, pos, entity)) {
+		if (entity instanceof ItemEntity item && entity.getY() < pos.getY() + getContentHeight(state) && entity.getBoundingBox().maxY > pos.getY() + 0.25D) {
 			var action = fdInteractions.map().get(item.getItem().getItem());
 			if (action instanceof FDCauldronInteraction act && act.perform(state, level, pos, item.getItem())) {
 				if (!level.isClientSide()) {
-					ItemStack remain = item.getItem().getCraftingRemainder();
+					ItemStack remain = item.getItem().getItem().getCraftingRemainder();
 					item.getItem().shrink(1);
 					if (item.getItem().isEmpty()) item.discard();
 					if (!act.result().isEmpty()) {
