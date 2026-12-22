@@ -28,7 +28,7 @@ public class FDLoot {
 		List<Item> list = new ArrayList<>();
 		for (var t : FDTrees.values()) list.add(t.getSapling().asItem());
 		list.add(FDBushes.BLUEBERRY.getFruit());
-		list.add(FDBushes.LEMON.getSeed());
+		list.add(FDBushes.LEMON.getFruit());
 		list.add(FDBushes.CRANBERRY.getFruit());
 		return list;
 	}
