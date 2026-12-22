@@ -25,7 +25,7 @@ public class WanderingTraderTrades {
 			var list = new java.util.ArrayList<VillagerTrades.ItemListing>();
 			for (var tree : FDTrees.values()) list.add(offer(5, new ItemStack(tree.getSapling())));
 			for (var bush : FDBushes.values()) list.add(offer(1, new ItemStack(bush.getFruit())));
-			builder.addOffersToPool(net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper.WanderingTraderOffersBuilder.SELL_COMMON_POOL,
+			builder.addOffersToPool(null /*TODO*/,
 					list.toArray(new VillagerTrades.ItemListing[0]));
 		});
 	}

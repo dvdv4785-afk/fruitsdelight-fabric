@@ -15,14 +15,14 @@ import net.minecraft.world.entity.Entity;
 import net.minecraft.world.level.block.Block;
 
 /** Server to client packet: show jam particles around an entity. type 0 = slide, 1 = jump. */
-public record BlockEffectPayload(int block, int entity, int type) implements CustomPacketPayload {
+public record BlockEffectPayload(int block, int entity, int kind) implements CustomPacketPayload {
 
 	public static final Type<BlockEffectPayload> TYPE = new Type<>(FDReg.id("block_effect"));
 
 	public static final StreamCodec<RegistryFriendlyByteBuf, BlockEffectPayload> CODEC = StreamCodec.composite(
 			ByteBufCodecs.VAR_INT, BlockEffectPayload::block,
 			ByteBufCodecs.VAR_INT, BlockEffectPayload::entity,
-			ByteBufCodecs.VAR_INT, BlockEffectPayload::type,
+			ByteBufCodecs.VAR_INT, BlockEffectPayload::kind,
 			BlockEffectPayload::new);
 
 	@Override
@@ -44,7 +44,7 @@ public record BlockEffectPayload(int block, int entity, int type) implements Cus
 		Entity e = level.getEntity(pkt.entity);
 		Block b = BuiltInRegistries.BLOCK.byId(pkt.block);
 		if (e != null && b instanceof JamBlock j) {
-			if (pkt.type == 0) j.showParticles(e, 5);
+			if (pkt.kind == 0) j.showParticles(e, 5);
 			else j.showParticles(e, 10);
 		}
 	}

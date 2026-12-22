@@ -60,7 +60,7 @@ public class ClientEffectHandlers {
 							curPos.getY() + 0.2D, curPos.getZ() + random.nextDouble(), 0, 0, 0);
 				}
 				for (int j = 0; j < 2; j++) {
-					level.addParticle(ParticleTypes.EFFECT, curPos.getX() + random.nextDouble(),
+					level.addParticle(ParticleTypes.GLOW, curPos.getX() + random.nextDouble(),
 							curPos.getY() + 0.2D, curPos.getZ() + random.nextDouble(), 0, 0, 0);
 				}
 				break;

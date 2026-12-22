@@ -25,12 +25,20 @@ jobs:
           mkdir -p run && echo "eula=true" > run/eula.txt
           printf 'online-mode=false\n' > run/server.properties
           (sleep 150; echo stop) | timeout 400 gradle runServer --console=plain > server.log 2>&1 || true
+      - name: Inspect Fabric API
+        if: always()
+        run: |
+          J=$(find ~/.gradle -name "fabric-object-builder-api*.jar" ! -name "*sources*" | head -1)
+          echo $J > javap.log
+          javap -cp "$J" 'net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper' >> javap.log 2>&1 || true
+          for c in $(unzip -l "$J" | grep -o 'net/fabricmc/fabric/api/object/builder/v1/trade/[A-Za-z$]*\.class' | sed 's/\.class//;s#/#.#g'); do javap -cp "$J" -public "$c" >> javap.log 2>&1; done
       - name: Publish log and jars to ci-logs branch
         if: always()
         run: |
           mkdir -p /tmp/out
           cp build.log /tmp/out/ || true
           cp server.log /tmp/out/ || true
+          cp javap.log /tmp/out/ || true
           cp run/logs/latest.log /tmp/out/latest.log || true
           cp build/libs/*.jar /tmp/out/ 2>/dev/null || true
           echo "$GITHUB_SHA" > /tmp/out/SHA
