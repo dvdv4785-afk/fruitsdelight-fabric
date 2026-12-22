@@ -31,7 +31,7 @@ public abstract class PlayerMixin {
 		return prev;
 	}
 
-	@ModifyReturnValue(at = @At("RETURN"), method = "getDefaultDimensions")
+	@ModifyReturnValue(at = @At("RETURN"), method = "getDimensions")
 	public EntityDimensions fruitsdelight$dimensions(EntityDimensions dim, Pose pose) {
 		Player self = (Player) (Object) this;
 		if (self.isShiftKeyDown() && self.hasEffect(FDEffects.SHRINKING)) return dim.scale(0.5f);
