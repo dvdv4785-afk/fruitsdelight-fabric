@@ -35,9 +35,9 @@ public enum FDMelons implements PlantDataEntry<FDMelons> {
 
 		melon = FDReg.block(name, BlockBehaviour.Properties.ofFullCopy(Blocks.MELON), Block::new);
 		FDReg.simpleBlockItem(name, melon);
-		stem = FDReg.block(name + "_stem", BlockBehaviour.Properties.ofFullCopy(Blocks.MELON_STEM),
+		stem = FDReg.block(name + "_stem", BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.PLANT).noCollision().randomTicks().instabreak().sound(net.minecraft.world.level.block.SoundType.HARD_CROP).pushReaction(net.minecraft.world.level.material.PushReaction.DESTROY),
 				p -> new StemBlock(blockKey, attachKey, itemKey, p));
-		attachedStem = FDReg.block("attached_" + name + "_stem", BlockBehaviour.Properties.ofFullCopy(Blocks.ATTACHED_MELON_STEM),
+		attachedStem = FDReg.block("attached_" + name + "_stem", BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.PLANT).noCollision().instabreak().sound(net.minecraft.world.level.block.SoundType.HARD_CROP).pushReaction(net.minecraft.world.level.material.PushReaction.DESTROY),
 				p -> new AttachedStemBlock(stemKey, blockKey, itemKey, p));
 		slice = FDReg.item(name + "_slice", p -> new Item(FDReg.food(p, food, sat, fast)));
 		seed = FDReg.item(name + "_seeds", p -> new BlockItem(stem, p.useItemDescriptionPrefix()));

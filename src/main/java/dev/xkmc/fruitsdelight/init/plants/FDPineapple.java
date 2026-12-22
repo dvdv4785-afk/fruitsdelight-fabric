@@ -26,7 +26,7 @@ public enum FDPineapple implements PlantDataEntry<FDPineapple> {
 	FDPineapple(int food, float sat, boolean fast) {
 		String name = name().toLowerCase(Locale.ROOT);
 		this.placementKey = ResourceKey.create(Registries.PLACED_FEATURE, FDReg.id(name));
-		plant = FDReg.block(name, BlockBehaviour.Properties.ofFullCopy(Blocks.WHEAT), PineappleBlock::new);
+		plant = FDReg.block(name, BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.PLANT).noCollision().randomTicks().instabreak().sound(net.minecraft.world.level.block.SoundType.CROP).pushReaction(net.minecraft.world.level.material.PushReaction.DESTROY), PineappleBlock::new);
 		wild = FDReg.block("wild_" + name, BlockBehaviour.Properties.ofFullCopy(Blocks.SHORT_GRASS), WildPineappleBlock::new);
 		FDReg.simpleBlockItem("wild_" + name, wild);
 		fruit = FDReg.item(name, Item::new);

@@ -14,7 +14,7 @@ public enum FDBushType {
 
 	public Block build(String name, FDBushes bush) {
 		return switch (this) {
-			case CROSS -> FDReg.block(name, BlockBehaviour.Properties.ofFullCopy(Blocks.SWEET_BERRY_BUSH),
+			case CROSS -> FDReg.block(name, BlockBehaviour.Properties.of().mapColor(net.minecraft.world.level.material.MapColor.PLANT).randomTicks().noCollision().sound(net.minecraft.world.level.block.SoundType.SWEET_BERRY_BUSH).pushReaction(net.minecraft.world.level.material.PushReaction.DESTROY),
 					p -> new FruitBushBlock(p, bush::getFruit, this));
 			case BLOCK -> {
 				var ans = FDReg.block(name, BlockBehaviour.Properties.ofFullCopy(Blocks.AZALEA),
