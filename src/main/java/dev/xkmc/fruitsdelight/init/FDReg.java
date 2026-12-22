@@ -9,7 +9,7 @@ import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.effect.MobEffect;
 import net.minecraft.world.food.FoodProperties;
 import net.minecraft.world.item.BlockItem;
-import net.minecraft.world.item.Consumables;
+import net.minecraft.world.item.consumables.Consumable;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -84,7 +84,7 @@ public class FDReg {
 
 	public static Item.Properties food(Item.Properties p, int nutrition, float sat, boolean fast) {
 		return p.food(new FoodProperties.Builder().nutrition(nutrition).saturationModifier(sat).build(),
-				Consumables.defaultFood().consumeSeconds(fast ? 0.8f : 1.6f).build());
+				Consumable.builder().consumeSeconds(fast ? 0.8f : 1.6f).build());
 	}
 
 	public static String toEnglishName(String internalName) {

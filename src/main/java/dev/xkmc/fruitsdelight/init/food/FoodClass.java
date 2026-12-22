@@ -43,7 +43,7 @@ public enum FoodClass {
 		}
 		var cons = Consumable.builder().consumeSeconds(fast ? 0.8f : 1.6f);
 		if (drink) {
-			SoundEvent sound = type.getType() == FoodType.JAM ? SoundEvents.HONEY_DRINK : SoundEvents.GENERIC_DRINK.value();
+			SoundEvent sound = type.getType() == FoodType.JAM ? SoundEvents.HONEY_DRINK.value() : SoundEvents.GENERIC_DRINK.value();
 			cons.animation(ItemUseAnimation.DRINK).sound(net.minecraft.core.Holder.direct(sound)).hasConsumeParticles(false);
 		} else {
 			cons.animation(ItemUseAnimation.EAT).sound(SoundEvents.GENERIC_EAT);

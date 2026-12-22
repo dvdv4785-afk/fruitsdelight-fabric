@@ -21,6 +21,11 @@ public class DurianBlock extends FallingBlock {
 	}
 
 	@Override
+	public int getDustColor(BlockState state, BlockGetter level, BlockPos pos) {
+		return 0xFF8A9A3A;
+	}
+
+	@Override
 	protected void falling(FallingBlockEntity be) {
 		be.setHurtsEntities(2, 40);
 	}

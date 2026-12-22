@@ -33,7 +33,7 @@ public abstract class DoubleBushBlock extends DoublePlantBlock implements Boneme
 	}
 
 	@Override
-	protected MapCodec<? extends DoublePlantBlock> codec() {
+	public MapCodec<? extends DoublePlantBlock> codec() {
 		return null;
 	}
 
