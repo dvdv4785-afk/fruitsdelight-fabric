@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/cranberry_jam_block"
+    "model": "fruitsdelight:item/cranberry_jam_block",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3201498
+      }
+    ]
   }
 }

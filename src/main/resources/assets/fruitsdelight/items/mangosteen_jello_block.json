@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/mangosteen_jello_block"
+    "model": "fruitsdelight:item/mangosteen_jello_block",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -267050
+      }
+    ]
   }
 }

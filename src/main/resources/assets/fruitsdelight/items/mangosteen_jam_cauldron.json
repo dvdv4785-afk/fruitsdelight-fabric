@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/mangosteen_jam_cauldron"
+    "model": "fruitsdelight:item/mangosteen_jam_cauldron",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -267050
+      }
+    ]
   }
 }

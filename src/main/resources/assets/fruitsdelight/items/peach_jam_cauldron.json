@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/peach_jam_cauldron"
+    "model": "fruitsdelight:item/peach_jam_cauldron",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1605020
+      }
+    ]
   }
 }

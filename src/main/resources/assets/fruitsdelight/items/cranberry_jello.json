@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/cranberry_jello"
+    "model": "fruitsdelight:item/cranberry_jello",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -3201498
+      }
+    ]
   }
 }

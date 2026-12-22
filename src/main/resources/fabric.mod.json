@@ -12,6 +12,9 @@
   "entrypoints": {
     "main": [
       "dev.xkmc.fruitsdelight.init.FruitsDelight"
+    ],
+    "client": [
+      "dev.xkmc.fruitsdelight.client.FruitsDelightClient"
     ]
   },
   "depends": {

@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/peach_jello"
+    "model": "fruitsdelight:item/peach_jello",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1605020
+      }
+    ]
   }
 }

@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/persimmon_jello_cauldron"
+    "model": "fruitsdelight:item/persimmon_jello_cauldron",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2007266
+      }
+    ]
   }
 }

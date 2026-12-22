@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/glowberry_cauldron"
+    "model": "fruitsdelight:item/glowberry_cauldron",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -349418
+      }
+    ]
   }
 }

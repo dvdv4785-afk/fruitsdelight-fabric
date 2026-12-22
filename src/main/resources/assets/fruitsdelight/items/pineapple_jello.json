@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/pineapple_jello"
+    "model": "fruitsdelight:item/pineapple_jello",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -140248
+      }
+    ]
   }
 }

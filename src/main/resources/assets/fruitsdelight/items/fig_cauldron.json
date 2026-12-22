@@ -1,6 +1,12 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/fig_cauldron"
+    "model": "fruitsdelight:item/fig_cauldron",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -2063081
+      }
+    ]
   }
 }
