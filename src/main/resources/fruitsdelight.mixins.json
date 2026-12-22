@@ -4,7 +4,14 @@
   "compatibilityLevel": "JAVA_21",
   "mixins": [
     "HoneyBlockMixin",
-    "PistonStructureResolverMixin"
+    "PistonStructureResolverMixin",
+    "LivingEntityMixin",
+    "BoatMixin",
+    "AnimalMixin",
+    "PlayerMixin",
+    "FoodDataMixin",
+    "BlockStateBaseMixin",
+    "BrushableBlockMixin"
   ],
   "injectors": {
     "defaultRequire": 1

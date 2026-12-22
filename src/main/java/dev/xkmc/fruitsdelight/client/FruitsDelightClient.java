@@ -18,6 +18,7 @@ public class FruitsDelightClient implements ClientModInitializer {
 
 	@Override
 	public void onInitializeClient() {
+		dev.xkmc.fruitsdelight.events.ClientEffectHandlers.register();
 		for (var e : FDTrees.values()) {
 			cutout(e.getSapling());
 			cutout(e.getLeaves());

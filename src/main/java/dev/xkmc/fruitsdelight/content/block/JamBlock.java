@@ -25,14 +25,16 @@ public class JamBlock extends HoneyBlock {
 	}
 
 	public void showJamSlideParticles(Entity entity) {
-		showParticles(entity, 5);
+		if (entity.level().isClientSide()) showParticles(entity, 5);
+		else dev.xkmc.fruitsdelight.events.BlockEffectPayload.send(this, entity, 0);
 	}
 
 	public void showJamJumpParticles(Entity entity) {
-		showParticles(entity, 10);
+		if (entity.level().isClientSide()) showParticles(entity, 10);
+		else dev.xkmc.fruitsdelight.events.BlockEffectPayload.send(this, entity, 1);
 	}
 
-	private void showParticles(Entity entity, int count) {
+	public void showParticles(Entity entity, int count) {
 		if (entity.level().isClientSide()) {
 			BlockState state = defaultBlockState();
 			for (int i = 0; i < count; ++i) {

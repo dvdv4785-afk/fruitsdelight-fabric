@@ -43,6 +43,9 @@ public class FruitsDelight implements ModInitializer {
 			if (!cauldronInit) { cauldronInit = true; dev.xkmc.fruitsdelight.init.food.FDCauldrons.init(); }
 		});
 		dev.xkmc.fruitsdelight.init.data.FDLoot.register();
+		dev.xkmc.fruitsdelight.events.BlockEffectPayload.register();
+		dev.xkmc.fruitsdelight.events.EffectHandlers.register();
+		dev.xkmc.fruitsdelight.events.WanderingTraderTrades.register();
 		PlantDataEntry.registerComposters();
 		PlantDataEntry.run(e -> BiomeModifications.addFeature(
 				BiomeSelectors.tag(e.getBiomeTag()), GenerationStep.Decoration.VEGETAL_DECORATION, e.getPlacementKey()));
