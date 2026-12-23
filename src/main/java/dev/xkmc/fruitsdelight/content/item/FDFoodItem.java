@@ -35,7 +35,7 @@ public class FDFoodItem extends Item implements IFDFoodItem {
 
 	public static ItemStack setContent(FDFoodItem item, FruitType e) {
 		var stack = item.getDefaultInstance();
-		stack.set(FDItems.FRUITS, List.of(e));
+		FDItems.setFruits(stack, List.of(e));
 		return stack;
 	}
 
@@ -66,7 +66,7 @@ public class FDFoodItem extends Item implements IFDFoodItem {
 			ItemStack stack = new ItemStack(this);
 			List<FruitType> list = new ArrayList<>();
 			for (int i = 0; i < size; i++) list.add(fruit);
-			stack.set(FDItems.FRUITS, list);
+			FDItems.setFruits(stack, list);
 			tab.accept(stack);
 		}
 	}

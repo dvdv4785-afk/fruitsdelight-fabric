@@ -40,7 +40,7 @@ public class JamCraftShapedRecipe extends ShapedRecipe {
 				list.add(item.food().fruit());
 			}
 		}
-		stack.set(FDItems.FRUITS, list);
+		FDItems.setFruits(stack, list);
 		return stack;
 	}
 

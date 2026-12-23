@@ -1,6 +1,17 @@
 {
   "model": {
     "type": "minecraft:model",
-    "model": "fruitsdelight:item/jam_bread"
+    "model": "fruitsdelight:item/jam_bread",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": -1
+      },
+      {
+        "type": "minecraft:custom_model_data",
+        "index": 0,
+        "default": -1
+      }
+    ]
   }
 }

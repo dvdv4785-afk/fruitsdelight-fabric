@@ -48,6 +48,18 @@ public class FDItems {
 		}
 	}
 
+	/** Stores jam contents and mirrors the colour into custom model data so item tints can read it. */
+	public static void setFruits(net.minecraft.world.item.ItemStack stack, List<FruitType> list) {
+		stack.set(FRUITS, list);
+		if (list.isEmpty()) {
+			stack.remove(net.minecraft.core.component.DataComponents.CUSTOM_MODEL_DATA);
+			return;
+		}
+		int c = list.get(1 % list.size()).color();
+		stack.set(net.minecraft.core.component.DataComponents.CUSTOM_MODEL_DATA,
+				new net.minecraft.world.item.component.CustomModelData(List.of(), List.of(), List.of(), List.of(0xFF000000 | c)));
+	}
+
 	public static void register() {
 	}
 

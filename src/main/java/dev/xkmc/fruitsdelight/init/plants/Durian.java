@@ -24,7 +24,7 @@ public class Durian {
 		FRUIT = FDReg.block(s, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).noOcclusion(), DurianBlock::new);
 		var fruitItem = FDReg.simpleBlockItem(s, FRUIT);
 		UPPER = FDReg.item("durian_helmet", p -> new DurianHelmetItem(
-				p.component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).build())));
+				p.component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD).setAsset(net.minecraft.resources.ResourceKey.create(net.minecraft.world.item.equipment.EquipmentAssets.ROOT_ID, FDReg.id("durian_helmet"))).build())));
 		LOWER = FDReg.item("durian_shell", Item::new);
 		return () -> fruitItem;
 	}
