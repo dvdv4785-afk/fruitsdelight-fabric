@@ -1,0 +1,29 @@
+/home/runner/.gradle/caches/modules-2/files-2.1/net.fabricmc.fabric-api/fabric-object-builder-api-v1/21.1.40+4fc5413f3e/d8e41eb2ace17bcd301b61472a8fcde5922f4b77/fabric-object-builder-api-v1-21.1.40+4fc5413f3e.jar
+Compiled from "TradeOfferHelper.java"
+public final class net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper {
+  public static void registerVillagerOffers(net.minecraft.class_5321<net.minecraft.class_3852>, int, java.util.function.Consumer<java.util.List<net.minecraft.class_3853$class_1652>>);
+  public static void registerVillagerOffers(net.minecraft.class_5321<net.minecraft.class_3852>, int, net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$VillagerOffersAdder);
+  public static synchronized void registerWanderingTraderOffers(java.util.function.Consumer<net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder>);
+}
+Compiled from "TradeOfferHelper.java"
+public interface net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$VillagerOffersAdder {
+  public abstract void onRegister(java.util.List<net.minecraft.class_3853$class_1652>, boolean);
+}
+Compiled from "TradeOfferHelper.java"
+public interface net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder {
+  public static final net.minecraft.class_2960 BUY_ITEMS_POOL;
+  public static final net.minecraft.class_2960 SELL_SPECIAL_ITEMS_POOL;
+  public static final net.minecraft.class_2960 SELL_COMMON_ITEMS_POOL;
+  public abstract net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder pool(net.minecraft.class_2960, int, net.minecraft.class_3853$class_1652...);
+  public default net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder pool(net.minecraft.class_2960, int, java.util.Collection<? extends net.minecraft.class_3853$class_1652>);
+  public default net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder addAll(net.minecraft.class_2960, java.util.Collection<? extends net.minecraft.class_3853$class_1652>);
+  public default net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder addAll(net.minecraft.class_2960, net.minecraft.class_3853$class_1652...);
+  public abstract net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder addOffersToPool(net.minecraft.class_2960, net.minecraft.class_3853$class_1652...);
+  public default net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder addOffersToPool(net.minecraft.class_2960, java.util.Collection<net.minecraft.class_3853$class_1652>);
+}
+Compiled from "TradeOfferHelper.java"
+public final class net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper {
+  public static void registerVillagerOffers(net.minecraft.class_5321<net.minecraft.class_3852>, int, java.util.function.Consumer<java.util.List<net.minecraft.class_3853$class_1652>>);
+  public static void registerVillagerOffers(net.minecraft.class_5321<net.minecraft.class_3852>, int, net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$VillagerOffersAdder);
+  public static synchronized void registerWanderingTraderOffers(java.util.function.Consumer<net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper$WanderingTraderOffersBuilder>);
+}
