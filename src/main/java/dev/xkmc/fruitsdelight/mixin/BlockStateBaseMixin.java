@@ -21,9 +21,9 @@ public abstract class BlockStateBaseMixin {
 	@Inject(at = @At("HEAD"), cancellable = true,
 			method = "getCollisionShape(Lnet/minecraft/world/level/BlockGetter;Lnet/minecraft/core/BlockPos;Lnet/minecraft/world/phys/shapes/CollisionContext;)Lnet/minecraft/world/phys/shapes/VoxelShape;")
 	public void fruitsdelight$passableLeaves(BlockGetter level, BlockPos pos, CollisionContext ctx, CallbackInfoReturnable<VoxelShape> cir) {
-		if (!((BlockBehaviour.BlockStateBase) (Object) this).is(BlockTags.LEAVES)) return;
 		if (ctx instanceof EntityCollisionContext ectx && ectx.getEntity() instanceof Projectile proj
-				&& proj.getTags().contains(EffectHandlers.LEAF_PIERCING_TAG)) {
+				&& proj.getTags().contains(EffectHandlers.LEAF_PIERCING_TAG)
+				&& ((BlockBehaviour.BlockStateBase) (Object) this).is(BlockTags.LEAVES)) {
 			cir.setReturnValue(Shapes.empty());
 		}
 	}
